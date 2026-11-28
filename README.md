@@ -1,5 +1,14 @@
 # TikTok ViewBot
 
+> **Status: Discontinued / Archived**
+>
+> **Why this project was abandoned:**
+> - **TikTok API WAF blocks:** Account registration and follow endpoints (`passport/app/region/`, `passport/device/register/`, `passport/email/register/v2/`) are blocked by TikTok's WAF and anti-bot checks, preventing automated account creation and actions.
+> - **Zefoy limitations:** The Zefoy automation relies on upstream service availability, enforces 60–120s cooldowns, and requires manual captcha solving per session.
+> - **Purpose of this archive:** Kept as a historical reference for HTTP session handling, request signing research, and automated `pytest` testing.
+
+---
+
 Two bots in the same repository:
 
 - **Zefoy bot** (`zefoy_bot/bot.py`) — sends views/followers/likes via Zefoy.com (free, no TikTok login required; works after solving 1 captcha).
